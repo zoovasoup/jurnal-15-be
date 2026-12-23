@@ -9,7 +9,7 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  // Prisma 7: URL koneksi tidak lagi dideklarasikan di sini, melainkan di prisma.config.ts
+  // Connection URL for migrations is configured in prisma.config.ts (Prisma 7).
 }
 
 enum Priority {

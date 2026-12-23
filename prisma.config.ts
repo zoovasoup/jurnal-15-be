@@ -11,6 +11,6 @@ export default defineConfig({
   datasource: {
     // Perintah migrasi (migrate deploy) memakai koneksi direct (tanpa -pooler).
     // Di lokal DIRECT_URL boleh kosong, otomatis memakai DATABASE_URL.
-    url: process.env["DIRECT_URL"] ?? process.env["DATABASE_URL"],
+    url: process.env["DIRECT_URL"] || process.env["DATABASE_URL"],
   },
 });
